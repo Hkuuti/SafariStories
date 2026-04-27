@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Safari Stories — Stories from the Wild</title>
+    <meta name="description" content="A premium storytelling platform for real safari experiences from across Africa. Share and discover stories from those who lived them." />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./src/styles.css" />
+  </head>
+  <body>
+    <!-- NAVIGATION -->
+    <header class="nav">
+      <a href="./index.html" class="nav__brand">
+        <img class="nav__mark" src="./img/logo.png" alt="Safari Stories" />
+        <span class="nav__brand-text">Safari Stories</span>
+      </a>
+      <nav class="nav__links">
+        <a href="./index.html" class="nav__link">Home</a>
+        <a href="#stories" class="nav__link">Stories</a>
+        <a href="./community.html" class="nav__link">Community</a>
+        <a href="https://tally.so/r/Y5oMJB" target="_blank" rel="noopener noreferrer" class="nav__cta">Share Your Story</a>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="hero__bg" style="background-image:url('./img/hero.png');"></div>
+      <div class="hero__veil"></div>
+      <div class="hero__content">
+        <span class="eyebrow">A Storytelling Platform</span>
+        <h1 class="hero__title">
+          Stories from the Wild.<br />
+          <span class="gold-italic">Told by Those Who Lived It.</span>
+        </h1>
+        <p class="hero__subtitle">
+          Real safari experiences from across Africa — captured in the words of travelers, guides, and dreamers.
+        </p>
+        <div class="hero__actions">
+          <a href="https://tally.so/r/Y5oMJB" target="_blank" rel="noopener noreferrer" class="btn btn--primary">
+            <span>Share Your Safari Story</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+          <a href="#featured" class="btn btn--ghost">Read Featured Story</a>
+        </div>
+      </div>
+      <a href="#featured" class="hero__scroll" aria-label="Scroll down">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- FEATURED STORY -->
+    <section class="section featured" id="featured">
+      <div class="section__head">
+        <span class="eyebrow">Featured Story</span>
+        <h2 class="section__title">A Story Worth Telling</h2>
+        <p class="section__sub">Hand-picked by our editors. The one we couldn't stop thinking about.</p>
+      </div>
+
+      <a href="./across-seven-lands.html" class="featured-card">
+        <div class="featured-card__media">
+          <img src="./img/heike/heike-portrait.jpg" alt="Portrait of Heike, photographer, holding her camera" loading="lazy" class="featured-card__img--portrait" />
+        </div>
+        <div class="featured-card__body">
+          <span class="meta">Seven Countries</span>
+          <h3 class="featured-card__title">Across Seven Lands: A Life Lived on Safari</h3>
+          <p class="featured-card__excerpt">
+            From Uganda's mist-covered forests to Namibia's sculpted deserts — a long-form journey through seven African
+            countries, told in scrolling cinematic chapters. The crowds, the silences, the elephant whose trunk reached
+            for a human arm and never let go…
+          </p>
+          <div class="featured-card__author">
+            <img src="./img/heike/heike-portrait.jpg" alt="Portrait of Heike" class="avatar avatar--photo" />
+            <div>
+              <p class="author-name">Heike</p>
+              <p class="author-loc">Female Travel Photographer · @seen.through.my.lenses</p>
+            </div>
+          </div>
+          <span class="link-arrow">Begin the Journey
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </span>
+        </div>
+      </a>
+    </section>
+
+    <!-- STORY FEED -->
+    <section class="section stories" id="stories">
+      <div class="section__head">
+        <span class="eyebrow">The Feed</span>
+        <h2 class="section__title">Voices from the Wild</h2>
+        <p class="section__sub">A growing collection of safari memories — submitted by travelers across the continent.</p>
+      </div>
+
+      <div class="stories__grid">
+        <a href="./across-seven-lands.html" class="story-card story-card--feature">
+          <div class="story-card__media">
+            <img src="./img/heike/elephants-walking.jpg" alt="A herd of elephants walking into golden dust" loading="lazy" />
+          </div>
+          <div class="story-card__body">
+            <span class="meta">Seven Countries</span>
+            <h3 class="story-card__title">Across Seven Lands: A Life Lived on Safari</h3>
+            <p class="story-card__excerpt">From Uganda's mist-covered forests to Namibia's sculpted deserts — a long-form journey through seven African countries, told in scrolling cinematic chapters…</p>
+            <div class="story-card__foot">
+              <span class="author-tag">— Heike</span>
+              <span class="dot">·</span>
+              <span class="meta-light">@seen.through.my.lenses</span>
+            </div>
+            <span class="read-more-btn">Begin the Journey
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </div>
+        </a>
+
+        <a href="./story-1.html" class="story-card">
+          <div class="story-card__media">
+            <img src="./img/story-1.png" alt="Elephants and Mount Kilimanjaro" loading="lazy" />
+          </div>
+          <div class="story-card__body">
+            <span class="meta">Amboseli, Kenya</span>
+            <h3 class="story-card__title">When the Mountain Showed Itself</h3>
+            <p class="story-card__excerpt">For three days the clouds hid Kilimanjaro. On the fourth morning, the herd walked into the frame and the sky lifted, as if on cue…</p>
+            <div class="story-card__foot">
+              <span class="author-tag">— Daniel M.</span>
+              <span class="dot">·</span>
+              <span class="meta-light">5 min read</span>
+            </div>
+            <span class="read-more-btn">Read Full Story
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </div>
+        </a>
+
+        <a href="./story-2.html" class="story-card">
+          <div class="story-card__media">
+            <img src="./img/story-2.png" alt="Two cheetahs at sunset" loading="lazy" />
+          </div>
+          <div class="story-card__body">
+            <span class="meta">Serengeti, Tanzania</span>
+            <h3 class="story-card__title">Two Brothers on a Termite Mound</h3>
+            <p class="story-card__excerpt">They watched the plain like generals. The light went from honey to copper to blood. They never moved. Neither did we…</p>
+            <div class="story-card__foot">
+              <span class="author-tag">— Hana T.</span>
+              <span class="dot">·</span>
+              <span class="meta-light">6 min read</span>
+            </div>
+            <span class="read-more-btn">Read Full Story
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- COMMUNITY -->
+    <section class="section community" id="community">
+      <div class="community__bg" style="background-image:url('./img/community.png');"></div>
+      <div class="community__veil"></div>
+      <div class="community__content">
+        <span class="eyebrow">Coming Soon</span>
+        <h2 class="community__title">A Community of Explorers <span class="gold-italic">is Coming</span></h2>
+        <p class="community__sub">
+          Connect with safari lovers from around the world. Share routes, lodges, photographers, and the kind of advice
+          that only comes from those who've slept under that sky.
+        </p>
+        <a href="./community.html" class="btn btn--primary">
+          <span>Join the Waitlist</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- ASK A SAFARI QUESTION -->
+    <section class="section ask" id="ask">
+      <div class="ask__inner">
+        <span class="eyebrow">Q&amp;A</span>
+        <h2 class="ask__title">Ask a <span class="gold-italic">Safari Question</span></h2>
+        <p class="ask__sub">
+          Not sure about your safari plans? Ask real travelers and explorers for guidance.
+        </p>
+        <a href="https://tally.so/r/441oqb" target="_blank" rel="noopener noreferrer" class="btn btn--primary ask__cta">
+          <span>Ask Your Question</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+            <path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <img class="nav__mark" src="./img/logo.png" alt="Safari Stories" />
+          <div>
+            <p class="footer__brand-name">Safari Stories</p>
+            <p class="footer__brand-tag">The wild deserves to be remembered.</p>
+          </div>
+        </div>
+        <nav class="footer__links">
+          <a href="./index.html">Home</a>
+          <a href="https://tally.so/r/Y5oMJB" target="_blank" rel="noopener noreferrer">Submit Story</a>
+          <a href="./community.html">Community</a>
+          <a href="https://instagram.com/travel_novaz" target="_blank" rel="noopener noreferrer" class="footer__social" aria-label="Follow @travel_novaz on Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+            <span>@travel_novaz</span>
+          </a>
+        </nav>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2026 Safari Stories. Crafted for the storytellers of the wild.</p>
+        <p class="footer__bottom-meta">Made with reverence for Africa.</p>
+      </div>
+    </footer>
+  </body>
+</html>
